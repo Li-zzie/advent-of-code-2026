@@ -183,9 +183,6 @@ print(base_1)
 >The solution uses a dictionary to keep track of how frequently each ID appears, then heapq to retrieve the three highest and lowest frequency entries.
 >As I've been working on understanding Big O notation and time complexity, I was thinking about how efficiently my solution processes the input.
 >Rather than repeatedly searching through the original list to count each ID, I build a dictionary in a single pass. This means the counting process is O(n), where n is the number of IDs in the input.
-
 >I can then reuse that dictionary to find both the most and least common IDs, rather than having to repeat the counting process.
-
 >Using heapq.nlargest() and heapq.nsmallest() also avoids having to manually sort the entire collection when I only need three results.
-
 >A relatively straightforward coding problem, but a cute opportunity to put some of my learning around Big O notation into practice!
