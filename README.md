@@ -1,4 +1,4 @@
-\# Advent of Code 2026 🎄
+# Advent of Code 2026 🎄
 
 
 
@@ -12,7 +12,7 @@ Although I've used Python before, I want to use these challenges to improve my s
 
 
 
-\## My Approach
+## My Approach
 
 
 
