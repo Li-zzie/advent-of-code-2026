@@ -219,5 +219,6 @@ Jokes aside, it was interesting seeing another way to handle the same problem. I
 ---
 
 > **🌸 Something I learnt!**
+> 
 > I think the biggest thing I learned was not to overcomplicate a problem. My first approach involved nested loops and repeatedly searching through a string, when I really only needed to work with six possible indexes.
 > Another thing was recognising when to scrap an approach rather than keep trying to fix it. Sometimes stepping back and looking at the problem differently is much easier than adding more and more logic to code that's already becoming complicated.
